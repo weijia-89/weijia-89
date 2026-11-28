@@ -8,14 +8,16 @@ I'm a senior engineer working on quality platforms and developer tooling. This b
 
 Before that, I built tests that compare analytics dashboards with backend data. I also worked on AI tools that check claims against source documents.
 
-## Things I've built in public
+## Public projects
 
-- I built [playwrighter](https://github.com/weijia-89/playwrighter) as a Playwright pattern library with a scorer that complains about fixed sleeps and brittle selectors. The score can't tell me whether the test catches the bug. I dogfooded it on a toy storefront in [northwind-qa](https://github.com/weijia-89/northwind-qa), where I keep the tests for known bugs as expected failures.
-- [toebeans](https://github.com/weijia-89/toebeans) is my Android app for keeping track of pet meds. Reminders and dose history stay on the phone, and the app works without an account.
-- I wanted to see what baby-tracking apps that call themselves private actually send over the network. [baby-app-audit](https://github.com/weijia-89/baby-app-audit) has the test harness and the evidence, app by app.
-- I'm secretly very proud of [palamedes](https://github.com/weijia-89/palamedes). It does some of the tedious footwork of checking AI research, down to finding the exact sentence that supports a claim. I still read the papers myself. Twenty minutes in, I get suspicious when all the p-values land just under the significance threshold.
-- [trainer](https://github.com/weijia-89/trainer.skill) carries the gym analogy over to coding agents. It has specialist skills for things like code review and debugging CI, plus tests that check whether the agent follows the advice.
-- [oncology-rag-lab](https://github.com/weijia-89/oncology-rag-lab) is a little local RAG evaluation lab for synthetic oncology notes. I wrote edge cases for the messy stuff, like stale text copied from an old note. I use it to compare model versions. CI checks for regressions.
-- I built [wcag-auditor](https://github.com/weijia-89/wcag-auditor) with Playwright and axe-core. I swapped out the local LLM for hand-written fix suggestions because I wanted to stop fighting hallucinations.
+Created [playwrighter](https://github.com/weijia-89/playwrighter) to flag things common anti-patterns in E2E tests! Test on [northwind-qa](https://github.com/weijia-89/northwind-qa).
 
-[LinkedIn](https://linkedin.com/in/wei-jia)
+I'm currently building [toebeans](https://github.com/weijia-89/toebeans) to help pet owners track medication dosing and time! Inspired by a close friend and a recently lost buddy. Wanted to make it easier both for them and for the little guy too. The app itself is very privacy-centered (no data gets sent back out except for if you installed it) and I'm working on uploading a medication library with dosing instructions.
+
+My partner and I were trying to pick a baby tracker. The internet kept recommending "private" so I wanted to put that to the test! [baby-app-audit](https://github.com/weijia-89/baby-app-audit) downloaded the APKs of many of the most popular baby tracking apps and ran mitmproxy to monitor the outbound calls. Currently working on shoring up the report and covering any gaps.
+
+I'm secretly very proud of [palamedes](https://github.com/weijia-89/palamedes). It does some of the tedious footwork of reading systematic reviews, like finding the exact sentence that backs up a claim, and then outputting a rigorously critical summary noting just how much you should be able to take away from that one study.
+
+The gym stuff made it into [trainer](https://github.com/weijia-89/trainer.skill), too. There are specialist skills for things like reviewing a diff or debugging CI. Just a harness for how I work and code.
+
+And, finally, here's my [LinkedIn](https://linkedin.com/in/wei-jia) 
